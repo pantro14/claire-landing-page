@@ -1,3 +1,10 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "phone-mockup",
+      "description": "A mockup of a phone displaying an application interface with a blue and white theme.",
+      "imageUrl": "https://images.unsplash.com/photo-1695048064952-44b984f2af6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwaG9uZSUyMG1vY2t1cHxlbnwwfHx8fDE3NTk1MjU1MDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "phone mockup"
+    }
+  ]
 }
