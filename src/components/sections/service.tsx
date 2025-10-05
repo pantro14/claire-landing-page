@@ -1,11 +1,11 @@
 import { Card, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
-import { Zap, BarChart3, ShieldCheck } from "lucide-react";
+import { DatabaseZap, BarChart3, Brain } from "lucide-react";
 
 const services = [
     {
-        icon: <Zap className="w-8 h-8 text-primary" />,
-        title: "Fast Integration",
-        description: "Seamlessly integrate our solution with your existing tools and workflows in minutes."
+        icon: <DatabaseZap className="w-8 h-8 text-primary" />,
+        title: "Data Integration",
+        description: "Seamlessly integrate our solution with existing air quality data"
     },
     {
         icon: <BarChart3 className="w-8 h-8 text-primary" />,
@@ -13,9 +13,9 @@ const services = [
         description: "Gain valuable insights with our advanced analytics and reporting features."
     },
     {
-        icon: <ShieldCheck className="w-8 h-8 text-primary" />,
-        title: "Secure & Reliable",
-        description: "Your data is safe with our enterprise-grade security and robust infrastructure."
+        icon: <Brain className="w-8 h-8 text-primary" />,
+        title: "Clair-E Assistant",
+        description: "Real time deisicion making assitance to improve your daily live."
     }
 ]
 
@@ -28,7 +28,7 @@ export function Service() {
                         <div className="inline-block rounded-lg bg-primary/10 px-3 py-1 text-sm text-primary font-medium">Our Services</div>
                         <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">What We Offer</h2>
                         <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-                           We provide a comprehensive suite of tools to help you achieve your goals and grow your business.
+                           We provide a way to understand how air quality shapes our daily lives, and we help experts uncover the hidden connections between air quality data and policy making.
                         </p>
                     </div>
                 </div>

@@ -14,14 +14,14 @@ export function Hero() {
                 <div className="grid gap-10 lg:grid-cols-2 lg:gap-16 items-center">
                     <div className="space-y-6 text-center lg:text-left">
                         <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl font-headline text-foreground">
-                            Clair-E: Your Vision, Clarified
+                            Clair-E, breathe better
                         </h1>
                         <p className="max-w-[600px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed mx-auto lg:mx-0">
-                            A minimal and professional landing page for your brand. This is a sample text, you can replace it with your own content. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                            Meet Clair-E: the platform that connects the dots between air quality, everyday life, and the decisions that shape our future.
                         </p>
                         <div className="flex flex-col gap-4 sm:flex-row justify-center lg:justify-start">
                             <Button size="lg">
-                                Get Started Free
+                                Get Started
                                 <ArrowRight className="ml-2 h-5 w-5" />
                             </Button>
                             <Button size="lg" variant="outline">
